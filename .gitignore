@@ -1,0 +1,11 @@
+# Ignorar todos los archivos que no sean notebooks (.ipynb)
+*
+!*/
+!*.ipynb
+!.gitignore
+!README.md
+
+# Ignorar carpeta de examen y checkpoints de Jupyter
+Examen/
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
